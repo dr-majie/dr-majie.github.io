@@ -1,4 +1,5 @@
 # 📰 News
+- [12/2026] I I was awarded as an excellent youth editor board member of the big data research journal.
 - [10/2026] I served as an Area Chair for ICML 2027.
 - [08/2026] One paper was accepted by EMNLP 2026.
 - [08/2026] I served as an Area Chair for ICLR 2027.
