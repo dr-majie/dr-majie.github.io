@@ -1,4 +1,6 @@
 # 📰 News
+- [12/2026] One paper was accepted by ICLR.
+- [12/2026] One paper was accepted by IEEE TMC.
 - [12/2026] I I was awarded as an excellent youth editor board member of the big data research journal.
 - [10/2026] I served as an Area Chair for ICML 2027.
 - [08/2026] One paper was accepted by EMNLP 2026.
@@ -7,14 +9,11 @@
 - [07/2026] I served as a Senior Program Committee for AAAI 2027.
 - [07/2026] One paper was accepted by COLM 2026.
 - [03/2026] I served as an Area Chair for NeurIPS 2026.
-- [03/2026] I served as an Associate Editor for Pattern Recognition.
-- [01/2026] I was supported by CAAI-Lenovo Blue Sky Research Fund Project.
-- [12/2025] We won the MLAIA best paper award.
-- [11/2025] I served as an Area Chair for ICML 2026.
-- [11/2025] I was supported by the CIPS-LMG Huawei Cloud Brainstorming Fund.
 <details>
   <summary>More News</summary>
  <pre>
+ 59. [12/2026] One paper was accepted by ICLR.
+ 58. [12/2026] One paper was accepted by IEEE TMC.
  57. [10/2026] I served as an Area Chair for ICML 2027.
  56. [08/2026] One paper was accepted by EMNLP 2026.
  55. [08/2026] I served as an Area Chair for ICLR 2027.
